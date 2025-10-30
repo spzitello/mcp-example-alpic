@@ -1,4 +1,3 @@
-#https://ai.gopubby.com/creating-and-deploying-an-mcp-server-from-scratch-5f5a04364cfd
 from mcp.server.fastmcp import FastMCP
 from pydantic import Field
 
